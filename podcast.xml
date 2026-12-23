@@ -6,10 +6,10 @@
     <language>en-us</language>
     <description>Daily orbital pass predictions for Wisconsin</description>
     <item>
-      <title>Daily Briefing - Tuesday, December 22</title>
-      <pubDate>Tue, 22 Dec 2026 08:44:09 -0600</pubDate>
+      <title>Daily Briefing - Wednesday, December 23</title>
+      <pubDate>Wed, 23 Dec 2026 08:33:49 -0600</pubDate>
       <enclosure url="https://sawsaw99-stack.github.io/yoto-satellite-tracker/satellite_feed.mp3" type="audio/mpeg"/>
-      <guid isPermaLink="false">satellite-pass-2026-12-22</guid>
+      <guid isPermaLink="false">satellite-pass-2026-12-23</guid>
       <itunes:duration>180</itunes:duration>
     </item>
   </channel>
